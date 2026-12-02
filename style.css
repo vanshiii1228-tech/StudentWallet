@@ -1,0 +1,185 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0ff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Website Header */
+header {
+    background-color: #6c3fc5;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #4b258f;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e0ccff;
+}
+
+/* Dashboard Section */
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 90%;
+    max-width: 1100px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #542b9c;
+    margin-bottom: 20px;
+}
+
+/* Dashboard Cards */
+#dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#dashboard h2 {
+    width: 100%;
+}
+
+#dashboard div {
+    flex: 1;
+    min-width: 180px;
+    background-color: #eee6ff;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#dashboard h3 {
+    color: #542b9c;
+    margin-bottom: 10px;
+}
+
+#dashboard p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+label {
+    font-weight: bold;
+    color: #444;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    background-color: #6c3fc5;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4b258f;
+}
+
+/* Expense History Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #6c3fc5;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f5f0ff;
+}
+
+/* Footer */
+footer {
+    background-color: #4b258f;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    #dashboard {
+        flex-direction: column;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    input, select, button {
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
